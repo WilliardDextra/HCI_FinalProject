@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noisescore</title>
+    <link rel="stylesheet" href="membershipPage.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Stalinist+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar_main">
+        <div class="header_logo">
+          <img src="Image Assets/noisecore_logo_header.png" />
+        </div>
+        <ul class="navbar">
+          <li><a href="dealsPage.html">Our Deals</a></li>
+          <li><a href="aboutUs.html">About Us</a></li>
+          <li><a href="product_headphone.html">Our Product</a></li>
+          <li><a href="homepage.html">Home</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Bagian Main Registration Form -->
+    <main>
+      <section class="explore">
+        <div class="hero_logo">
+          <img src="Image Assets/noisecore_logo_aboutUs.png" alt="" />
+        </div>
+        <h2>Membership Registration</h2>
+        <div class="products">
+          <div class="product-card">
+            <form id="registrationForm">
+              <p class="form-title">Let's Complete Your Information</p>
+              <!-- Full Name -->
+              <label>Full Name</label>
+              <input class="name" type="text" id="name" required />
+              <!-- Email -->
+              <label>Email</label>
+              <input class="email" type="email" id="email" required />
+              <!-- Chosee Gender -->
+              <label>Gender</label>
+              <div class="gender-group">
+                <button type="button" class="gender-btn male">MALE</button>
+                <button type="button" class="gender-btn female">FEMALE</button>
+              </div>
+              <input type="hidden" id="gender" />
+              <!-- Date Of Birth -->
+              <label>Date Of Birth</label>
+              <input class="dob" type="date" id="dob" required />
+              <!-- Password -->
+              <label>Password</label>
+              <input class="password" type="password" id="password" required />
+              <div class="checkbox-group">
+                <!-- Terms & Condition -->
+                <input type="checkbox" id="agree" />
+                <label for="agree">I Agree To The Terms and Conditions</label>
+              </div>
+              <button type="submit" class="submit">Submit</button>
+              <div id="toast" class="toast">Registration Successful!</div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer_logo">
+          <img src="Image Assets/noisecore_logo_footer.png" />
+        </div>
+        <div class="footer_identity">
+          <p>Founded: 2021</p>
+          <p>Location: Jakarta, Indonesia</p>
+          <p>&copy; 2025 Noisescore, Inc. All Rights Reserved</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="membershipPage.js"></script>
+  </body>
+</html>
